@@ -28,7 +28,7 @@ class PortfolioController extends Controller
 
             'bio' => 'Passionate photoshop with NCIII certificate...',
 
-            'profile_image' => 'https://via.placeholder.com/300x300?text=Your+Photo',
+            'profile_image' => 'https://lh3.googleusercontent.com/a/ACg8ocIWHFL62FfGNPtP663Uom1lzRCnJ0EBGhJK5crVSxjo-tGdBnI=s288-c-no',
 
             'skills' => ['Laravel', 'PHP', 'JavaScript', 'HTML5', 'CSS3'],
 

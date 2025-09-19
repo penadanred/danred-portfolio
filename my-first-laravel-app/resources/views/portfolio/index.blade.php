@@ -40,10 +40,10 @@
         <div class="row">
             <div class="col-md-4 mb-4">
                 <div class="card h-100">
-                    <img src="https://pbs.twimg.com/media/GEzMOAxWwAAFKGn.png?name=orig" class="card-img-top" alt="Task Manager App">
+                    <img src="https://img.freepik.com/free-vector/calendar-red-glyph-style_78370-7233.jpg?semt=ais_incoming&w=740&q=80" class="card-img-top" alt="Calendar">
                     <div class="card-body">
-                        <h5 class="card-title">Task Manager App</h5>
-                        <p class="card-text">A full-stack task management application built with Laravel and Vue.js. Users can create, update, and delete tasks in real-time.</p>
+                        <h5 class="card-title">Calendar</h5>
+                        <p class="card-text">Calendar is a system used to organize and keep track of time, typically dividing time into days, weeks, months, and years. It helps to schedule events, plan activities, and keep track of holidays, important dates, and appointments..</p>
                     </div>
                 </div>
             </div>
@@ -60,10 +60,10 @@
 
             <div class="col-md-4 mb-4">
                 <div class="card h-100">
-                    <img src="https://static.vecteezy.com/system/resources/previews/026/571/030/non_2x/weather-icon-with-sun-and-cloud-on-transparent-background-free-png.png" class="card-img-top" alt="Weather App">
+                    <img src="https://blog.getbootstrap.com/assets/img/2021/01/icons-130-new.png" class="card-img-top" alt="Weather App">
                     <div class="card-body">
-                        <h5 class="card-title">Weather App</h5>
-                        <p class="card-text">A JavaScript-based weather app that fetches live data from the OpenWeather API. Users can search cities and view forecasts.</p>
+                        <h5 class="card-title">Bootstrap Icon</h5>
+                        <p class="card-text">Bootstrap Icons is a free, open-source icon library created by the team behind the popular Bootstrap framework. It provides a set of scalable vector icons that can be easily integrated into web projects, making it a convenient choice for developers and designers who use Bootstrap for building responsive websites..</p>
                     </div>
                 </div>
             </div>
